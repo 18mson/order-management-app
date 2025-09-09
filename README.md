@@ -1,3 +1,39 @@
+## Order Management App
+
+### How to Use This App
+
+This is a simple Order Management web application built with React, TypeScript, and Vite.
+
+#### Getting Started
+
+1. **Install dependencies:**
+  ```bash
+  npm install
+  ```
+
+2. **Start the development server:**
+  ```bash
+  npm run dev
+  ```
+
+3. **Open the app:**
+  Visit [http://localhost:5173](http://localhost:5173) in your browser.
+
+#### Features
+
+- Add, edit, and delete orders
+- Add items to each order
+- Edit and remove items from orders
+- All data is stored in your browser session (no backend required)
+
+#### Usage
+
+1. Click "Add Order" to create a new order.
+2. Fill in the order details and add items.
+3. Save the order. You can edit or delete orders at any time.
+4. All changes are saved automatically in your browser session.
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
